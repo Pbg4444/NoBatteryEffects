@@ -1,4 +1,5 @@
 # No Battery Effects (ColorOS 17)
+[LSPosed module](https://github.com/Xposed-Modules-Repo/eu.pbg4444.nobatteryeffects)
 
 An Xposed module that turns off ColorOS's battery nagging:
 
