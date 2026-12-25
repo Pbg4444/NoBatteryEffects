@@ -7,7 +7,7 @@ local.properties
 .idea/
 *.iml
 
-# APKs (build output, or the System UI APK kept here for reference) and signing keys
+# APKs (build output, or a Settings APK kept here for reference) and signing keys
 *.apk
 *.jks
 *.keystore
