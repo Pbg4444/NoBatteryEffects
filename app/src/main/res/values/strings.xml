@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="module_name">No Battery Effects</string>
+    <string name="module_description">ColorOS 17: removes the low battery popup, the yellow/red status bar battery and the charging and low battery sounds.</string>
+</resources>
